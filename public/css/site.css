@@ -1,5 +1,5 @@
 /* Growing Women in Business, site stylesheet.
-   Tokens follow the Brand OS palette used by scorecard.html (navy, berry, rose, sage).
+   Tokens follow the Brand OS palette used by scorecard.html (navy, berry, rose, petal pink; no sage since 12 Dec 2026).
    The variable names are unchanged from the earlier pink and mint set, so every
    component on every page re-skins without a rewrite. Headings use --font-heading,
    which points at Cormorant Garamond. */
@@ -19,8 +19,8 @@
   --rose: #DF8491;       /* accent only, never body text */
   --blush: #FBEBEA;
   --blush-deep: #EAD9D3; /* hairlines */
-  --mint: #ADC1BB;       /* light sage */
-  --mint-deep: #3F6E64;  /* deep sage, focus rings */
+  --mint: #F4C2CA;       /* petal pink (was light sage; GWIB has no sage since 12 Dec 2026) */
+  --mint-deep: #7E2836;  /* deep berry, focus rings (was deep sage) */
   --white: #FFFFFF;
   --paper: #FBF6F2;
   --cream: #FDF9F1;

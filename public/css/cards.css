@@ -472,7 +472,7 @@
 
 /* ==========================================================================
    Lighter card backs, so the decks stand out from the navy table.
-   Daily Pep is berry, the Fear Buddy is sage. Cream borders and emblem.
+   Daily Pep is berry, the Fear Buddy is plum (was sage until 12 Dec 2026). Cream borders and emblem.
    ========================================================================== */
 .deck[data-deck="pep"] .oracle-back {
   color: var(--cream);
@@ -495,7 +495,7 @@
     radial-gradient(1.6px 1.6px at 30% 78%, rgba(255, 255, 255, 0.9), transparent),
     radial-gradient(1.2px 1.2px at 74% 70%, rgba(255, 255, 255, 0.8), transparent),
     radial-gradient(circle at 50% 46%, rgba(255, 255, 255, 0.2), transparent 55%),
-    linear-gradient(160deg, #5B8A7F 0%, #3F6E64 55%, #2F574F 100%);
+    linear-gradient(160deg, #8E4466 0%, #6E2F4E 55%, #521F39 100%);
   box-shadow: 0 0 0 1px rgba(253, 249, 241, 0.25), 0 26px 50px -20px rgba(0, 0, 0, 0.55);
 }
 .deck .oracle-back::before { border-color: rgba(253, 249, 241, 0.75); }
